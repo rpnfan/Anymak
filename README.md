@@ -110,6 +110,9 @@ The following animation illustrates how a symmetrical hand position can be "tran
 
 ![image](https://github.com/user-attachments/assets/7c6a03a9-2f24-4b0a-9ea6-c7fa49fddeb4)
 
+> [!NOTE]
+> The two outer positions on the bottom row are not used for characters or modifiers at all. This is intentional, because to reach these key positions you need to twist the hand more or less in an uncomfortable way. The layout _does_ use 6-columns, because in contrast the pinky can use the other positions quite comfortable. 
+
 ![image](https://github.com/user-attachments/assets/00decf95-202d-4a7b-ac61-3b326a359a00)
 
 ![image](https://github.com/user-attachments/assets/155a3021-b209-4422-9df6-600055914241)
