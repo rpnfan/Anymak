@@ -111,7 +111,7 @@ The following animation illustrates how a symmetrical hand position can be "tran
 ![image](https://github.com/user-attachments/assets/7c6a03a9-2f24-4b0a-9ea6-c7fa49fddeb4)
 
 > [!NOTE]
-> The two outer positions on the bottom row are not used for characters or modifiers at all. This is intentional, because to reach these key positions you need to twist the hand more or less in an uncomfortable way. The layout _does_ use 6-columns, because in contrast the pinky can use the other positions quite comfortable. 
+> The two outer positions on the bottom row are not used for characters or modifiers at all. This is intentional, because to reach these key positions you need to twist the hand more or less in an uncomfortable way. You can leave these positions free or assign a non-critical and less often used function to it. The layout _does_ use 6-columns, because in contrast to the outermost bottom-row positions the pinky can use the other positions on the home-row and top row quite comfortable. The key in the outermost column is the layer switch for the symbol layer.
 
 ![image](https://github.com/user-attachments/assets/00decf95-202d-4a7b-ac61-3b326a359a00)
 
